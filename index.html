@@ -37,6 +37,10 @@
   </head> -->
   
     <head>
+
+     <script type="text/javascript"
+src="https://www.gstatic.com/charts/loader.js">
+</script>
       
       <img src="WebBanner2026.png" alt="Banner" style="width:80vw; margin:5vh auto 0; display:block;">
         <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
@@ -163,6 +167,42 @@ After the MGU-H was effectively banned by the FIA in 2026, the MGU-K had to incr
 Figure 1: Schematic diagram of a Formula 1 hybrid power unit (Ruiz-Alba Gayá, 2020).
 
 Overall,the ERS has had a massive improvement to the efficiency and performance of F1 powertrains. The introduction of KERS in 2009 showed how energy that would have been dissipated could be recycled and used as additional power. The advancements made with the MGU-K and MGU-H in 2014 improved efficiency and output greatly. Despite the removal of MGU-H in 2026 due to regulations, the increased power output of the MGU-K demonstrates how F1 continues to develop more advanced and efficient energy recovery technology. Ultimately, ERS allows much greater performance and increases the efficiency of the powertrain significantly.
+
+<div id="chart_div"></div>
+
+<script type="text/javascript">
+
+google.charts.load('current', {
+    'packages': ['corechart']
+});
+
+google.charts.setOnLoadCallback(drawChart);
+
+function drawChart() {
+
+    var data = google.visualization.arrayToDataTable([
+        ['Type', 'Energy output / kJ'],
+        ['MGU-K (pre-////)', 140],
+        ['MGU-H (pre-////)', 90],
+        ['MGU-K + MGU-H', 230]
+        ['MGU-K (post-////', 270]
+    ]);
+
+    var options = {
+        title: 'Energy output of mechanisms',
+        hAxis: { title: 'Output' },
+        vAxis: { title: 'Type' },
+        colors: ['#1B365D']
+    };
+
+    var chart = new google.visualization.BarChart(
+        document.getElementById('chart_div')
+    );
+
+    chart.draw(data, options);
+}
+
+</script>
 
 </pre>
 
