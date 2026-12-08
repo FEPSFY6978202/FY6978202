@@ -181,11 +181,11 @@ google.charts.setOnLoadCallback(drawChart);
 function drawChart() {
 
     var data = google.visualization.arrayToDataTable([
-        ['Type', 'Energy output / kJ'],
-        ['MGU-K (pre-////)', 140],
-        ['MGU-H (pre-////)', 90],
-        ['MGU-K + MGU-H', 230],
-        ['MGU-K (post-////)', 270]
+        ['Type', 'Energy output / kW'],
+        ['MGU-K (pre-2014)', 120],
+        ['MGU-H (pre-2014)', 0],
+        ['MGU-K + MGU-H', 0],
+        ['MGU-K (post-2014)', 350]
     ]);
 
     var options = {
